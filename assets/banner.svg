@@ -141,7 +141,7 @@
         fill="url(#textGradient)" 
         filter="url(#glow)"
         style="paint-order: stroke fill; stroke: none;">
-    Awesome Project Costing & Time Tracking
+    Awesome Project Costing &amp; Time Tracking
   </text>
   
   <!-- Subtitle - ALWAYS IN FOREGROUND -->
