@@ -66,7 +66,7 @@ The **Project Costing & Time Tracking** market is estimated at **$8.5B–$12B AR
 
 ## Open-Source GitHub Projects 🌟
 
-| Project | Stars | License | Description |
+| Project | GitHub_Stars | License | Description |
 |---------|-------|---------|-------------|
 | **[Solidtime](https://github.com/solidtime/solidtime)** | [![GitHub Repo stars](https://img.shields.io/github/stars/solidtime/solidtime?style=social&color=white)](https://github.com/solidtime/solidtime/stargazers) | AGPL-3.0 | Modern time tracker (9k+ ⭐) with native desktop app & automatic activity detection. Strong time capture; cost/profitability features less developed than Kimai. |
 | **[Ever Gauzy](https://github.com/gauzy/gauzy)** | [![GitHub Repo stars](https://img.shields.io/github/stars/gauzy/gauzy?style=social&color=white)](https://github.com/gauzy/gauzy/stargazers) | AGPL-3.0 | Open business management platform (8.4k+ ⭐) combining time tracking, CRM, HR, project management. Broader scope = less focused time-cost features. |
@@ -80,7 +80,7 @@ The **Project Costing & Time Tracking** market is estimated at **$8.5B–$12B AR
 | **[SuperProductivity](https://github.com/johannesjo/super-productivity)** | [![GitHub Repo stars](https://img.shields.io/github/stars/johannesjo/super-productivity?style=social&color=white)](https://github.com/johannesjo/super-productivity/stargazers) | MIT | Advanced todo list + time tracker + Jira/GitHub/GitLab sync. Time sheets, work log, break reminders. Cost tracking via manual rate fields. |
 | **[TimeTracker](https://github.com/time-tracker/time-tracker)** | [![GitHub Repo stars](https://img.shields.io/github/stars/time-tracker/time-tracker?style=social&color=white)](https://github.com/time-tracker/time-tracker/stargazers) | MIT | Simple self-hosted time tracking with projects, tasks, tags, reports. Docker ready. Basic cost calculation via hourly rates. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page. Click to ⭐ your favorites!
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. Click to ⭐ your favorites!
 
 ### Additional Notable Open-Source Options
 
